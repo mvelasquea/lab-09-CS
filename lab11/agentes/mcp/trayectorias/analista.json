@@ -1,0 +1,8 @@
+[
+ {"pensamiento": "Antes de buscar cupos reviso las reglas de reserva que publica el servidor.", "accion": "leer_recurso", "args": {"uri": "citasalud://reglas-reserva"}},
+ {"pensamiento": "Busco cupos de Pediatría en la clínica.", "accion": "cupos_disponibles", "args": {"especialidad": "Pediatría", "sede": "CLINICA"}},
+ {"pensamiento": "El servidor rechazó la especialidad y me indica los valores válidos (sin tilde, en mayúsculas). Corrijo y repito.", "accion": "cupos_disponibles", "args": {"especialidad": "PEDIATRIA", "sede": "CLINICA"}},
+ {"pensamiento": "Hay un cupo de Pediatría en la clínica. Creo el borrador con ese cupo; la herramienta escribe, así que necesita aprobación humana.", "accion": "reservar_cita_borrador", "args": {"dni": "45678912", "celular": "959000111", "especialidad": "PEDIATRIA", "sede": "CLINICA"}},
+ {"pensamiento": "Ahora cuento las citas confirmadas del 27 de octubre.", "accion": "citas_del_dia", "args": {"fecha": "2026-10-27", "estado": "CONFIRMADA"}},
+ {"pensamiento": "Tengo el cupo, el borrador y el conteo de confirmadas.", "final": "Hay un cupo de Pediatría en la clínica: el 27/10/2026 a las 11:00 con el Dr. Condori. Dejé el borrador BORRADOR-01 con ese cupo; la cita NO está confirmada y el personal debe confirmarla. El 27/10/2026 hay 2 citas confirmadas (09:00 y 10:00)."}
+]

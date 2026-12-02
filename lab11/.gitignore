@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+.venv/
+plantuml*.jar
+node_modules/
+
+# Lab 11: borradores generados por el servidor MCP (datos enmascarados, no se versionan)
+borradores/

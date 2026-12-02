@@ -1,0 +1,17 @@
+{
+ "cupos_disponibles": {
+  "descripcion": "Cupos médicos libres de una especialidad en una sede (solo lectura).\nespecialidad: MEDICINA_GENERAL, PEDIATRIA, CARDIOLOGIA o DERMATOLOGIA. sede: CLINICA (por defecto) u HOSPITAL.\nDevuelve hasta 10 cupos: id, médico, inicio ISO y carga.",
+  "caracteres": 529,
+  "tokens": 132
+ },
+ "citas_del_dia": {
+  "descripcion": "Citas de una fecha, ordenadas por hora (solo lectura).\nfecha: AAAA-MM-DD. estado (opcional): SOLICITADA, CONFIRMADA, ATENDIDA, NO_ASISTIO o CANCELADA.\nDevuelve hasta 20 citas con alias del paciente, nunca su DNI ni su nombre.",
+  "caracteres": 490,
+  "tokens": 122
+ },
+ "reservar_cita_borrador": {
+  "descripcion": "Crea borradores/BORRADOR-NN.md con una solicitud de cita y el cupo propuesto. NO confirma la cita ni\nbloquea el cupo; el personal la confirma después y nada existente se modifica.\ndni: 8 dígitos. celular: 9 dígitos que empiezan con 9. especialidad y sede: como en cupos_disponibles.\npolitica: PROXIMO (por defecto), CARGA o PREFERIDO. Aplica las validaciones de reserva del dominio.",
+  "caracteres": 917,
+  "tokens": 229
+ }
+}

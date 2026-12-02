@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "citasalud": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["${workspaceFolder}/agentes/mcp/servidor_mcp/citasalud_mcp.py"]
+    }
+  }
+}
